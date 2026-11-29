@@ -4,7 +4,7 @@
   "servers": [
     {
       "remark": "1",
-      "address": "193.106.220.72",
+      "address": "89.125.156.232",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
@@ -18,13 +18,13 @@
     },
     {
       "remark": "2",
-      "address": "193.106.220.72",
+      "address": "89.125.156.232",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
       "security": "reality",
-      "sni": "eh.vk.ru",
-      "fingerprint": "firefox",
+      "sni": "itunes.apple.com",
+      "fingerprint": "safari",
       "publicKey": "tdvBkXvjqkA_Sq5oxAB7EZDRz1qVtQqJm2DoUlSP9XQ",
       "shortId": "221b3e411478dd",
       "spiderX": "/8b098acb822d601",
