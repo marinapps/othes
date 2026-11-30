@@ -4,7 +4,7 @@
   "servers": [
     {
       "remark": "1",
-      "address": "45.89.110.180",
+      "address": "48.103.188.158",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
@@ -18,7 +18,7 @@
     },
     {
       "remark": "2",
-      "address": "45.89.110.138",
+      "address": "48.103.188.158",
       "port": 443,
       "id": "258c4dcb-5b9e-4e4e-bdc6-fe664eaf4e9a",
       "flow": "xtls-rprx-vision",
